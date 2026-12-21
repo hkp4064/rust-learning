@@ -53,3 +53,11 @@ Crate is a collection of Rust source code files. (think of it like library or pa
 **Unlike C++ `(cin >> n)`, Rust always reads standard input as text first, so you must explicitly convert it.**
 
 The user must press `enter` to satisfy **`read_line`**.
+
+---
+
+Use `--vcs none` so Cargo doesn't create another nested `.git` repository:
+
+```
+cargo new new-project --vcs none
+```
