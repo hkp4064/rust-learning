@@ -25,12 +25,12 @@ fn main() {
 
     // floating types
     let p = 2.0; // f64
-    let q:f32 = 3.0; // f32
+    let q: f32 = 3.0; // f32
     println!("p: {p} and q: {q}");
 
     let quotient = 56.7 / 32.2;
     println!("56.7 / 32.2 = {quotient}");
-    
+
     let truncated_negative = -5 / 3;
     let truncated_positive = 5 / 3;
     println!("-5 / 3 = {truncated_negative}"); // results -1 not -2
@@ -38,12 +38,12 @@ fn main() {
 
     // boolean
     let t = true;
-    let f:bool = false;
+    let f: bool = false;
     println!("possible values of boolean {t} and {f}.");
 
     // character
     let c = 'z';
-    let z:char = 'Z';
+    let z: char = 'Z';
     let emoji = '🙂';
     println!("char can be small like {c}, capital like {z} or emoji like {emoji}");
 
@@ -58,7 +58,8 @@ fn main() {
     let _one = x.2;
 
     // array
-    let a = [1, 2, 3, 4, 5];
+    let _a = [1, 2, 3, 4, 5];
     let a: [i32; 5] = [1, 2, 3, 4, 5];
 
+    println!("{}", a[0]);
 }

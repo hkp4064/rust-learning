@@ -43,4 +43,3 @@ The first `spaces` variable is a string type, and the second `spaces` variable i
 ```
 
 The error says we’re not allowed to mutate a variable’s type.
-
